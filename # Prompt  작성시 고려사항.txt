@@ -40,6 +40,3 @@ Role / Goal / Input / Output / 성공기준
 commands 
 cursor rule --> 헌법
 skill --> sub agent 의  rule
-
-
-@c:\DEV\MagicSquare_xx\ 전체 코드에 대한 아키텍쳐 및 클래스 다이어그램, 메서드 목록표 알려줘
