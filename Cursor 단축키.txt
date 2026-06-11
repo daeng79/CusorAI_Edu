@@ -1,0 +1,4 @@
+Cursor 단축키
+
+ctrl + l :  new agent
+ctrl + k : 특정 코드 블럭 후 누르면 해당 코드에 대해 요청 가능

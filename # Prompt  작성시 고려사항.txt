@@ -1,0 +1,45 @@
+# Prompt  작성시 고려사항
+- PCTF 방식으로 프롬프트 작성을 하면,
+좀더 완성도 있는 & 구체적인 내용을 작성할 수 있다.
+
+- 7-step framework 도 있다.
+
+- 프롬프트 작성시, 나와 너(  AI Tool ) 에 대한  페르소나 지정.
+
+- 제약 조건을 잘 명시 하여야 한다.
+
+- 예시 3개를 잘 언급한다. ( few-shot)
+
+PCTF
+
+Persona
+Context
+Test
+Format : 어떻게 결과를 줘야하는지를 지시해줘야한다.
+
+문제의 프롬프트 예시
+"현재 프로젝트에서 QA 작업을 해줘"
+
+* 현재 프로젝트 --> 심볼을 통해서  context engineering 을 해줘야 한다 @프로젝트명
+
+
+프로젝트 설계 (R-G-I-O) : Coding Agent 에게 필요한 걸 설정하는 단계
+Role / Goal / Input / Output / 성공기준
+
+7단계
+주제선정 > 프로젝트 설계 > A(Ask) = RED > R (Respond) = GREEN > R(Refine) = Refectory > R (Repeat) > 기능확장
+
+주제선정 시  Mom Test 시 나와 agent 간 역할 설정 중요
+
+신규프로젝트 시작 전 - 나:언터뷰(pain point 를 응답), 커서:질문자
+레거시코드 - 나:질문자, 커서:응답자
+
+* cursor -> gitHub push ==> MCP 를 통해 편리하게 진행하는 법 배울꺼임
+
+
+commands 
+cursor rule --> 헌법
+skill --> sub agent 의  rule
+
+
+@c:\DEV\MagicSquare_xx\ 전체 코드에 대한 아키텍쳐 및 클래스 다이어그램, 메서드 목록표 알려줘
